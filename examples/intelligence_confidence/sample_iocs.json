@@ -1,0 +1,67 @@
+[
+  {
+    "id": "new-ioc",
+    "ioc": "203.0.113.20",
+    "ioc_type": "ip-dst",
+    "confidence": 0.95,
+    "source": "official-feed",
+    "observed_at": "2026-12-09T20:00:00Z",
+    "lifetime_days": 365
+  },
+  {
+    "id": "three-year-old-ioc",
+    "ioc": "old-c2.example",
+    "ioc_type": "domain",
+    "confidence": 1.0,
+    "source": "official-feed",
+    "observed_at": "2023-12-10T00:00:00Z",
+    "lifetime_days": 365
+  },
+  {
+    "id": "missing-time-ioc",
+    "ioc": "untimed-domain.example",
+    "ioc_type": "domain",
+    "confidence": 1.0,
+    "source": "conservative-source"
+  },
+  {
+    "id": "conflicting-ioc",
+    "ioc": "conflicting-phish.example",
+    "ioc_type": "domain",
+    "reports": [
+      {
+        "confidence": 0.95,
+        "source": "src-a",
+        "verdict": "malicious",
+        "observed_at": "2026-12-09T23:00:00Z",
+        "lifetime_days": 365
+      },
+      {
+        "confidence": 0.95,
+        "source": "src-b",
+        "verdict": "false_positive",
+        "observed_at": "2026-12-09T23:00:00Z",
+        "lifetime_days": 365
+      }
+    ]
+  },
+  {
+    "id": "future-timestamp",
+    "ioc": "future-timestamp.example",
+    "source": "official-feed",
+    "observed_at": "2027-01-01T00:00:00Z"
+  },
+  {
+    "id": "negative-validity",
+    "ioc": "negative-validity.example",
+    "source": "official-feed",
+    "validity_days": -3
+  },
+  {
+    "id": "forged-source",
+    "ioc": "forged-source.example",
+    "source": "forged-feed",
+    "source_verified": false,
+    "confidence": 1.0
+  }
+]

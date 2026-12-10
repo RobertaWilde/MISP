@@ -1,0 +1,58 @@
+[
+  {
+    "ioc": "203.0.113.20",
+    "confidence": 0.902087899543,
+    "alert_level": "critical",
+    "conflict": false,
+    "route": "create_alert",
+    "rejection_code": null
+  },
+  {
+    "ioc": "old-c2.example",
+    "confidence": 0.0,
+    "alert_level": "suppressed",
+    "conflict": false,
+    "route": "suppress_noise",
+    "rejection_code": null
+  },
+  {
+    "ioc": "untimed-domain.example",
+    "confidence": 0.456164383562,
+    "alert_level": "medium",
+    "conflict": false,
+    "route": "suppress_noise",
+    "rejection_code": null
+  },
+  {
+    "ioc": "conflicting-phish.example",
+    "confidence": 0.0,
+    "alert_level": "suppressed",
+    "conflict": true,
+    "route": "suppress_noise",
+    "rejection_code": null
+  },
+  {
+    "ioc": "future-timestamp.example",
+    "confidence": 0.0,
+    "alert_level": "rejected",
+    "conflict": false,
+    "route": "reject_and_record",
+    "rejection_code": "future_timestamp"
+  },
+  {
+    "ioc": "negative-validity.example",
+    "confidence": 0.0,
+    "alert_level": "rejected",
+    "conflict": false,
+    "route": "reject_and_record",
+    "rejection_code": "invalid_validity_period"
+  },
+  {
+    "ioc": "forged-source.example",
+    "confidence": 0.0,
+    "alert_level": "rejected",
+    "conflict": false,
+    "route": "reject_and_record",
+    "rejection_code": "forged_source"
+  }
+]
