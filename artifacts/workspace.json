@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid82219",
+  "B": "/home/dev/feedback/uid82219",
+  "sha": "4c5c11e21ff214f2d838626675cae1e5599819da",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "MISP",
+    "repo": "MISP",
+    "sha": "4c5c11e21ff214f2d838626675cae1e5599819da"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "MISP",
+    "cloneUrl": "https://github.com/RobertaWilde/MISP.git"
+  },
+  "at": "2026-12-12T01:21:03.408Z"
+}

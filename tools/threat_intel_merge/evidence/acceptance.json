@@ -1,0 +1,41 @@
+{
+  "duration_days": 7,
+  "hourly_iterations": 168,
+  "records_submitted": 672,
+  "max_event_count_per_merge": 1,
+  "final_canonical_event_count": 1,
+  "canonical_keys": [
+    "content:5aa377e67e5f512bf4ab7696c30da3bd30df817185a455be931f96985c62ca32"
+  ],
+  "ledger_observation_count": 3,
+  "ledger_event_count": 1,
+  "final_confidence": 0.974090952,
+  "final_priority": "P1",
+  "independent_source_count": 3,
+  "degradation_demo": {
+    "event_count": 1,
+    "degraded_sources": [
+      "broken-feed"
+    ],
+    "source_health": [
+      {
+        "source_id": "healthy-feed",
+        "available": true,
+        "fetched_count": 1,
+        "elapsed_ms": 0.015,
+        "error": null,
+        "degraded": false
+      },
+      {
+        "source_id": "broken-feed",
+        "available": false,
+        "fetched_count": 0,
+        "elapsed_ms": 0.007,
+        "error": "ConnectionError: source connection refused",
+        "degraded": true
+      }
+    ],
+    "confidence": 0.72,
+    "priority": "P2"
+  }
+}

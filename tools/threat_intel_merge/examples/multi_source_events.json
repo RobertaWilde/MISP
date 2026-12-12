@@ -1,0 +1,65 @@
+{
+  "events": [
+    {
+      "source_id": "feed-alpha",
+      "title": "Finance phishing kit uses phantom C2",
+      "observed_at": 1797100000.0,
+      "event_type": "phishing",
+      "confidence": 0.88,
+      "threat_level_id": 1,
+      "source_reliability": 0.95,
+      "external_id": "alpha-inc-4242",
+      "indicators": [
+        {"type": "domain", "value": "phantom-c2.example.net"},
+        {"type": "sha256", "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"},
+        {"type": "cve", "value": "CVE-2026-4242"}
+      ]
+    },
+    {
+      "source_id": "feed-alpha",
+      "title": "Finance phishing kit uses phantom C2",
+      "observed_at": 1797100000.0,
+      "event_type": "phishing",
+      "confidence": 0.88,
+      "threat_level_id": 1,
+      "source_reliability": 0.95,
+      "external_id": "alpha-inc-4242",
+      "indicators": [
+        {"type": "domain", "value": "phantom-c2.example.net"},
+        {"type": "sha256", "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"},
+        {"type": "cve", "value": "CVE-2026-4242"}
+      ]
+    },
+    {
+      "source_id": "feed-beta",
+      "title": "Banking credential phishing campaign INC-4242",
+      "observed_at": 1797100060.0,
+      "event_type": "phishing",
+      "confidence": 0.74,
+      "threat_level_id": 2,
+      "source_reliability": 0.90,
+      "external_id": "BETA/INC-4242",
+      "indicators": [
+        {"type": "domain", "value": "phantom-c2.example.net"},
+        {"type": "sha256", "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"},
+        {"type": "cve", "value": "CVE-2026-4242"},
+        {"type": "url", "value": "http://phantom-c2.example.net/panel"}
+      ]
+    },
+    {
+      "source_id": "feed-gamma",
+      "title": "Phishing infrastructure cluster report",
+      "observed_at": 1797100120.0,
+      "event_type": "phishing-campaign",
+      "confidence": 0.62,
+      "threat_level_id": 1,
+      "source_reliability": 0.85,
+      "external_id": "gamma-4242",
+      "indicators": [
+        {"type": "domain", "value": "phantom-c2.example.net"},
+        {"type": "sha256", "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"},
+        {"type": "cve", "value": "CVE-2026-4242"}
+      ]
+    }
+  ]
+}

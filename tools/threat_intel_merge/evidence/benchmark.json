@@ -1,0 +1,25 @@
+{
+  "event_count": 5000,
+  "rounds": 10,
+  "merge_duration_ms": {
+    "p50": 131.158,
+    "p95": 224.946,
+    "max": 253.669
+  },
+  "threshold_max_ms": 1000.0,
+  "all_rounds_within_threshold": true,
+  "merged_event_count_each_round": [
+    625,
+    625,
+    625,
+    625,
+    625,
+    625,
+    625,
+    625,
+    625,
+    625
+  ],
+  "python": "3.14.4",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+}

@@ -1,0 +1,74 @@
+{
+  "event_count": 1,
+  "received_count": 4,
+  "duplicate_count": 1,
+  "elapsed_ms": 0.5,
+  "degraded_sources": [],
+  "warnings": [],
+  "sources": [],
+  "events": [
+    {
+      "canonical_key": "content:cda6d73db0ed2f67b049fc6bc022eae8e565a31af296bd51aaeca92af010cd34",
+      "title": "Banking credential phishing campaign INC-4242",
+      "event_type": "phishing",
+      "threat_level_id": 1,
+      "confidence": 0.974090952,
+      "priority": "P1",
+      "priority_score": 0.974091,
+      "independent_source_count": 3,
+      "observation_count": 3,
+      "duplicate_count": 1,
+      "source_ids": [
+        "feed-alpha",
+        "feed-beta",
+        "feed-gamma"
+      ],
+      "evidence_groups": [
+        {
+          "group_id": "source:feed-alpha",
+          "source_ids": [
+            "feed-alpha"
+          ],
+          "observation_count": 1,
+          "calibrated_confidence": 0.836
+        },
+        {
+          "group_id": "source:feed-beta",
+          "source_ids": [
+            "feed-beta"
+          ],
+          "observation_count": 1,
+          "calibrated_confidence": 0.666
+        },
+        {
+          "group_id": "source:feed-gamma",
+          "source_ids": [
+            "feed-gamma"
+          ],
+          "observation_count": 1,
+          "calibrated_confidence": 0.527
+        }
+      ],
+      "indicators": [
+        {
+          "type": "cve",
+          "value": "CVE-2026-4242"
+        },
+        {
+          "type": "domain",
+          "value": "phantom-c2.example.net"
+        },
+        {
+          "type": "sha256",
+          "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+        },
+        {
+          "type": "url",
+          "value": "http://phantom-c2.example.net/panel"
+        }
+      ],
+      "first_seen": 1797100000.0,
+      "last_seen": 1797100120.0
+    }
+  ]
+}
